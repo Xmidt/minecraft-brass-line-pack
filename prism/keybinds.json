@@ -1,0 +1,829 @@
+{
+ "_about": "The Brass Line default keymap. build-instance.py writes it into minecraft/options.txt in the Prism import zip. Keys are Minecraft key names (key.keyboard.*, key.mouse.*, ':CONTROL' etc. for a modifier); null = unbound. Every key binding of every mod in the pack is listed so nothing is left on a clashing default. ctx says where a key works: game (default, while playing), gui (only inside a screen), any (both), jei (JEI's own screen contexts, left at JEI defaults). No key may appear twice in the same context. Rebuild the zip after editing: python3 prism/build-instance.py",
+ "data_version": 3465,
+ "groups": [
+  {
+   "name": "Movement",
+   "binds": [
+    {
+     "id": "key.forward",
+     "key": "key.keyboard.w",
+     "label": "Walk forward"
+    },
+    {
+     "id": "key.left",
+     "key": "key.keyboard.a",
+     "label": "Strafe left"
+    },
+    {
+     "id": "key.back",
+     "key": "key.keyboard.s",
+     "label": "Walk back"
+    },
+    {
+     "id": "key.right",
+     "key": "key.keyboard.d",
+     "label": "Strafe right"
+    },
+    {
+     "id": "key.jump",
+     "key": "key.keyboard.space",
+     "label": "Jump"
+    },
+    {
+     "id": "key.sneak",
+     "key": "key.keyboard.left.shift",
+     "label": "Sneak"
+    },
+    {
+     "id": "key.sprint",
+     "key": "key.keyboard.left.control",
+     "label": "Sprint (toggle)",
+     "short": "Sprint"
+    }
+   ]
+  },
+  {
+   "name": "Gameplay",
+   "binds": [
+    {
+     "id": "key.attack",
+     "key": "key.mouse.left",
+     "label": "Attack / break"
+    },
+    {
+     "id": "key.use",
+     "key": "key.mouse.right",
+     "label": "Use / place"
+    },
+    {
+     "id": "key.pickItem",
+     "key": "key.mouse.middle",
+     "label": "Pick block"
+    },
+    {
+     "id": "key.drop",
+     "key": "key.keyboard.q",
+     "label": "Drop item"
+    },
+    {
+     "id": "key.inventory",
+     "key": "key.keyboard.e",
+     "label": "Inventory"
+    },
+    {
+     "id": "key.swapOffhand",
+     "key": "key.keyboard.f",
+     "label": "Swap offhand"
+    },
+    {
+     "id": "key.hotbar.1",
+     "key": "key.keyboard.1",
+     "label": "Hotbar slot 1"
+    },
+    {
+     "id": "key.hotbar.2",
+     "key": "key.keyboard.2",
+     "label": "Hotbar slot 2"
+    },
+    {
+     "id": "key.hotbar.3",
+     "key": "key.keyboard.3",
+     "label": "Hotbar slot 3"
+    },
+    {
+     "id": "key.hotbar.4",
+     "key": "key.keyboard.4",
+     "label": "Hotbar slot 4"
+    },
+    {
+     "id": "key.hotbar.5",
+     "key": "key.keyboard.5",
+     "label": "Hotbar slot 5"
+    },
+    {
+     "id": "key.hotbar.6",
+     "key": "key.keyboard.6",
+     "label": "Hotbar slot 6"
+    },
+    {
+     "id": "key.hotbar.7",
+     "key": "key.keyboard.7",
+     "label": "Hotbar slot 7"
+    },
+    {
+     "id": "key.hotbar.8",
+     "key": "key.keyboard.8",
+     "label": "Hotbar slot 8"
+    },
+    {
+     "id": "key.hotbar.9",
+     "key": "key.keyboard.9",
+     "label": "Hotbar slot 9"
+    },
+    {
+     "id": "quark.keybind.change_hotbar",
+     "key": "key.keyboard.z",
+     "label": "Hotbar swapper (hold, Quark)",
+     "short": "Hotbar swap"
+    },
+    {
+     "id": "supplementaries.keybind.quiver",
+     "key": "key.keyboard.v",
+     "label": "Pick arrow from quiver (Supplementaries)",
+     "short": "Quiver"
+    },
+    {
+     "id": "key.ad_astra.toggle_suit_flight",
+     "key": "key.keyboard.h",
+     "label": "Toggle space-suit flight (Ad Astra)",
+     "short": "Suit flight"
+    },
+    {
+     "id": "key.ad_astra.open_radio",
+     "key": "key.keyboard.i",
+     "label": "Vehicle radio (Ad Astra)",
+     "short": "Radio"
+    }
+   ]
+  },
+  {
+   "name": "Create and trains",
+   "binds": [
+    {
+     "id": "create.keyinfo.toolbelt",
+     "key": "key.keyboard.left.alt",
+     "label": "Nearby toolboxes (hold, Create)",
+     "short": "Toolbox"
+    },
+    {
+     "id": "create.keyinfo.toolmenu",
+     "key": "key.keyboard.x",
+     "label": "Schematic tool menu (hold, Create)",
+     "short": "Schematic"
+    },
+    {
+     "id": "create.keyinfo.rotate_menu",
+     "key": null,
+     "label": "Block rotation menu (Create)"
+    },
+    {
+     "id": "railways.keyinfo.bogey_menu",
+     "key": "key.keyboard.c",
+     "label": "Bogey menu (Steam 'n' Rails)",
+     "short": "Bogey menu"
+    },
+    {
+     "id": "railways.keyinfo.cycle_menu",
+     "key": "key.keyboard.y",
+     "label": "Cycle menu (Steam 'n' Rails)",
+     "short": "Cycle menu"
+    },
+    {
+     "id": "key.createrailwaysnavigator.route_overlay_options",
+     "key": "key.keyboard.n",
+     "label": "Train route overlay options (Railways Navigator)",
+     "short": "Route"
+    },
+    {
+     "id": "key.ponder.ponder",
+     "key": "key.keyboard.w",
+     "label": "Ponder: hold W over an item for its animated guide",
+     "short": "Ponder",
+     "ctx": "gui"
+    }
+   ]
+  },
+  {
+   "name": "Building",
+   "binds": [
+    {
+     "id": "quark.keybind.variant_selector",
+     "key": "key.keyboard.r",
+     "label": "Block variant selector (hold, Quark)",
+     "short": "Variants"
+    },
+    {
+     "id": "quark.keybind.lock_rotation",
+     "key": "key.keyboard.k",
+     "label": "Lock placement rotation (Quark)",
+     "short": "Rot. lock"
+    }
+   ]
+  },
+  {
+   "name": "Map and waypoints",
+   "binds": [
+    {
+     "id": "key.journeymap.map_toggle_alt",
+     "key": "key.keyboard.m",
+     "label": "World map (JourneyMap)",
+     "short": "Map"
+    },
+    {
+     "id": "key.journeymap.minimap_toggle_alt",
+     "key": "key.keyboard.m:CONTROL",
+     "label": "Minimap on/off (Ctrl+M)"
+    },
+    {
+     "id": "key.journeymap.create_waypoint",
+     "key": "key.keyboard.b",
+     "label": "New waypoint",
+     "short": "Waypoint +"
+    },
+    {
+     "id": "key.journeymap.fullscreen_waypoints",
+     "key": "key.keyboard.u",
+     "label": "Waypoint list",
+     "short": "Waypoints",
+     "ctx": "any"
+    },
+    {
+     "id": "key.journeymap.toggle_waypoints",
+     "key": null,
+     "label": "Show/hide waypoints"
+    },
+    {
+     "id": "key.journeymap.minimap_type",
+     "key": "key.keyboard.left.bracket",
+     "label": "Minimap: day/night/cave type",
+     "short": "Map type"
+    },
+    {
+     "id": "key.journeymap.minimap_preset",
+     "key": "key.keyboard.backslash",
+     "label": "Minimap: next preset",
+     "short": "Map preset"
+    },
+    {
+     "id": "key.journeymap.zoom_in",
+     "key": "key.keyboard.equal",
+     "label": "Map zoom in",
+     "short": "Zoom +"
+    },
+    {
+     "id": "key.journeymap.zoom_out",
+     "key": "key.keyboard.minus",
+     "label": "Map zoom out",
+     "short": "Zoom −"
+    },
+    {
+     "id": "key.journeymap.fullscreen_create_waypoint",
+     "key": "key.keyboard.b",
+     "label": "World map: new waypoint",
+     "ctx": "gui"
+    },
+    {
+     "id": "key.journeymap.fullscreen_chat_position",
+     "key": "key.keyboard.c",
+     "label": "World map: post position in chat",
+     "ctx": "gui"
+    },
+    {
+     "id": "key.journeymap.fullscreen_options",
+     "key": "key.keyboard.o",
+     "label": "World map: options",
+     "ctx": "gui"
+    },
+    {
+     "id": "key.journeymap.fullscreen.north",
+     "key": "key.keyboard.up",
+     "label": "World map: pan north",
+     "ctx": "gui"
+    },
+    {
+     "id": "key.journeymap.fullscreen.south",
+     "key": "key.keyboard.down",
+     "label": "World map: pan south",
+     "ctx": "gui"
+    },
+    {
+     "id": "key.journeymap.fullscreen.east",
+     "key": "key.keyboard.right",
+     "label": "World map: pan east",
+     "ctx": "gui"
+    },
+    {
+     "id": "key.journeymap.fullscreen.west",
+     "key": "key.keyboard.left",
+     "label": "World map: pan west",
+     "ctx": "gui"
+    },
+    {
+     "id": "key.journeymap.fullscreen.disable_buttons",
+     "key": "key.keyboard.h",
+     "label": "World map: hide buttons",
+     "ctx": "gui"
+    }
+   ]
+  },
+  {
+   "name": "Friends and base",
+   "binds": [
+    {
+     "id": "key.playerlist",
+     "key": "key.keyboard.tab",
+     "label": "Player list"
+    },
+    {
+     "id": "key.chat",
+     "key": "key.keyboard.t",
+     "label": "Chat"
+    },
+    {
+     "id": "key.command",
+     "key": "key.keyboard.slash",
+     "label": "Command"
+    },
+    {
+     "id": "key.socialInteractions",
+     "key": "key.keyboard.p",
+     "label": "Social screen"
+    },
+    {
+     "id": "gui.xaero_pac_key_open_menu",
+     "key": "key.keyboard.apostrophe",
+     "label": "Claims and party menu (Open Parties and Claims)",
+     "short": "Claims"
+    },
+    {
+     "id": "key.advancements",
+     "key": "key.keyboard.l",
+     "label": "Advancements"
+    }
+   ]
+  },
+  {
+   "name": "Screen and settings",
+   "binds": [
+    {
+     "id": "key.screenshot",
+     "key": "key.keyboard.f2",
+     "label": "Screenshot"
+    },
+    {
+     "id": "key.togglePerspective",
+     "key": "key.keyboard.f5",
+     "label": "Camera view"
+    },
+    {
+     "id": "key.fullscreen",
+     "key": "key.keyboard.f11",
+     "label": "Fullscreen"
+    },
+    {
+     "id": "iris.keybind.toggleShaders",
+     "key": "key.keyboard.f6",
+     "label": "Shaders on/off (Oculus)",
+     "short": "Shaders"
+    },
+    {
+     "id": "iris.keybind.shaderPackSelection",
+     "key": "key.keyboard.f7",
+     "label": "Shader pack screen (Oculus)",
+     "short": "Shader menu"
+    },
+    {
+     "id": "quark.keybind.camera_mode",
+     "key": "key.keyboard.f12",
+     "label": "Camera mode for screenshots (Quark)",
+     "short": "Camera mode"
+    },
+    {
+     "id": "quark.keybind.back",
+     "key": "key.mouse.4",
+     "label": "Back in menus (mouse button 4, Quark)",
+     "ctx": "gui"
+    },
+    {
+     "id": "key.jade.config",
+     "key": "key.keyboard.keypad.0",
+     "label": "Jade settings",
+     "short": "Jade ⚙"
+    },
+    {
+     "id": "key.jade.show_overlay",
+     "key": "key.keyboard.keypad.1",
+     "label": "Jade overlay on/off",
+     "short": "Jade"
+    },
+    {
+     "id": "key.jade.toggle_liquid",
+     "key": "key.keyboard.keypad.2",
+     "label": "Jade: show liquids",
+     "short": "Jade liquid"
+    },
+    {
+     "id": "key.jade.show_recipes",
+     "key": "key.keyboard.keypad.3",
+     "label": "Jade: recipes of the block you look at",
+     "short": "Jade recipes"
+    },
+    {
+     "id": "key.jade.show_uses",
+     "key": "key.keyboard.keypad.4",
+     "label": "Jade: uses of the block you look at",
+     "short": "Jade uses"
+    },
+    {
+     "id": "key.jade.show_details",
+     "key": "key.keyboard.keypad.5",
+     "label": "Jade: show details (hold)",
+     "short": "Jade details"
+    },
+    {
+     "id": "key.simplytooltips.cycle_tab",
+     "key": "key.keyboard.g",
+     "label": "Tooltip: next tab (Simply Tooltips)",
+     "ctx": "gui"
+    }
+   ]
+  },
+  {
+   "name": "Recipe viewer (JEI, inside screens)",
+   "binds": [
+    {
+     "id": "key.jei.bookmark",
+     "key": "key.keyboard.a",
+     "label": "JEI: bookmark",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.cheatItemStack",
+     "key": "key.mouse.left:SHIFT",
+     "label": "JEI: cheatItemStack",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.cheatItemStack2",
+     "key": "key.mouse.middle",
+     "label": "JEI: cheatItemStack2",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.cheatOneItem",
+     "key": "key.mouse.left",
+     "label": "JEI: cheatOneItem",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.cheatOneItem2",
+     "key": "key.mouse.right",
+     "label": "JEI: cheatOneItem2",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.clearSearchBar",
+     "key": "key.mouse.right",
+     "label": "JEI: clearSearchBar",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.closeRecipeGui",
+     "key": "key.keyboard.escape",
+     "label": "JEI: closeRecipeGui",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.copy.recipe.id",
+     "key": null,
+     "label": "JEI: copy.recipe.id",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.focusSearch",
+     "key": "key.keyboard.f:CONTROL",
+     "label": "JEI: focusSearch",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.maxTransferRecipeBookmark",
+     "key": "key.mouse.left:CONTROL",
+     "label": "JEI: maxTransferRecipeBookmark",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.nextCategory",
+     "key": "key.keyboard.page.down:SHIFT",
+     "label": "JEI: nextCategory",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.nextPage",
+     "key": null,
+     "label": "JEI: nextPage",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.nextRecipePage",
+     "key": "key.keyboard.page.down",
+     "label": "JEI: nextRecipePage",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.nextSearch",
+     "key": "key.keyboard.down",
+     "label": "JEI: nextSearch",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.previousCategory",
+     "key": "key.keyboard.page.up:SHIFT",
+     "label": "JEI: previousCategory",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.previousPage",
+     "key": null,
+     "label": "JEI: previousPage",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.previousRecipePage",
+     "key": "key.keyboard.page.up",
+     "label": "JEI: previousRecipePage",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.previousSearch",
+     "key": "key.keyboard.up",
+     "label": "JEI: previousSearch",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.recipeBack",
+     "key": "key.keyboard.backspace",
+     "label": "JEI: recipeBack",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.showRecipe",
+     "key": "key.keyboard.r",
+     "label": "JEI: showRecipe",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.showRecipe2",
+     "key": "key.mouse.left",
+     "label": "JEI: showRecipe2",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.showUses",
+     "key": "key.keyboard.u",
+     "label": "JEI: showUses",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.showUses2",
+     "key": "key.mouse.right",
+     "label": "JEI: showUses2",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.toggleBookmarkOverlay",
+     "key": null,
+     "label": "JEI: toggleBookmarkOverlay",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.toggleCheatMode",
+     "key": null,
+     "label": "JEI: toggleCheatMode",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.toggleCheatModeConfigButton",
+     "key": "key.mouse.left:CONTROL",
+     "label": "JEI: toggleCheatModeConfigButton",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.toggleEditMode",
+     "key": null,
+     "label": "JEI: toggleEditMode",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.toggleHideIngredient",
+     "key": "key.mouse.left:CONTROL",
+     "label": "JEI: toggleHideIngredient",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.toggleOverlay",
+     "key": "key.keyboard.o:CONTROL",
+     "label": "JEI: toggleOverlay",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.toggleWildcardHideIngredient",
+     "key": "key.mouse.right:CONTROL",
+     "label": "JEI: toggleWildcardHideIngredient",
+     "ctx": "jei"
+    },
+    {
+     "id": "key.jei.transferRecipeBookmark",
+     "key": "key.mouse.left:SHIFT",
+     "label": "JEI: transferRecipeBookmark",
+     "ctx": "jei"
+    }
+   ]
+  },
+  {
+   "name": "Unbound on purpose",
+   "binds": [
+    {
+     "id": "key.smoothCamera",
+     "key": null,
+     "label": "key.smoothCamera"
+    },
+    {
+     "id": "key.spectatorOutlines",
+     "key": null,
+     "label": "key.spectatorOutlines"
+    },
+    {
+     "id": "key.saveToolbarActivator",
+     "key": null,
+     "label": "key.saveToolbarActivator"
+    },
+    {
+     "id": "key.loadToolbarActivator",
+     "key": null,
+     "label": "key.loadToolbarActivator"
+    },
+    {
+     "id": "iris.keybind.reload",
+     "key": null,
+     "label": "iris.keybind.reload"
+    },
+    {
+     "id": "key.jade.narrate",
+     "key": null,
+     "label": "key.jade.narrate"
+    },
+    {
+     "id": "key.simplytooltips.capture_gif",
+     "key": null,
+     "label": "key.simplytooltips.capture_gif"
+    },
+    {
+     "id": "key.entityculling.toggle",
+     "key": null,
+     "label": "key.entityculling.toggle"
+    },
+    {
+     "id": "keybinds.bettercombat.feint",
+     "key": null,
+     "label": "keybinds.bettercombat.feint"
+    },
+    {
+     "id": "keybinds.bettercombat.toggle_mine_with_weapons",
+     "key": null,
+     "label": "keybinds.bettercombat.toggle_mine_with_weapons"
+    },
+    {
+     "id": "key.simplyswords.mainhand_ability",
+     "key": null,
+     "label": "key.simplyswords.mainhand_ability"
+    },
+    {
+     "id": "key.simplyswords.offhand_ability",
+     "key": null,
+     "label": "key.simplyswords.offhand_ability"
+    },
+    {
+     "id": "quark.keybind.autorun",
+     "key": null,
+     "label": "quark.keybind.autorun"
+    },
+    {
+     "id": "quark.keybind.transfer_insert",
+     "key": null,
+     "label": "quark.keybind.transfer_insert"
+    },
+    {
+     "id": "quark.keybind.transfer_extract",
+     "key": null,
+     "label": "quark.keybind.transfer_extract"
+    },
+    {
+     "id": "quark.keybind.shift_lock",
+     "key": null,
+     "label": "quark.keybind.shift_lock"
+    },
+    {
+     "id": "quark.keybind.sort_player",
+     "key": null,
+     "label": "quark.keybind.sort_player"
+    },
+    {
+     "id": "quark.keybind.sort_container",
+     "key": null,
+     "label": "quark.keybind.sort_container"
+    },
+    {
+     "id": "quark.keybind.narrator_readout",
+     "key": null,
+     "label": "quark.keybind.narrator_readout"
+    },
+    {
+     "id": "quark.keybind.narrator_full_readout",
+     "key": null,
+     "label": "quark.keybind.narrator_full_readout"
+    },
+    {
+     "id": "quark.emote.no",
+     "key": null,
+     "label": "quark.emote.no"
+    },
+    {
+     "id": "quark.emote.yes",
+     "key": null,
+     "label": "quark.emote.yes"
+    },
+    {
+     "id": "quark.emote.wave",
+     "key": null,
+     "label": "quark.emote.wave"
+    },
+    {
+     "id": "quark.emote.salute",
+     "key": null,
+     "label": "quark.emote.salute"
+    },
+    {
+     "id": "quark.emote.cheer",
+     "key": null,
+     "label": "quark.emote.cheer"
+    },
+    {
+     "id": "quark.emote.clap",
+     "key": null,
+     "label": "quark.emote.clap"
+    },
+    {
+     "id": "quark.emote.think",
+     "key": null,
+     "label": "quark.emote.think"
+    },
+    {
+     "id": "quark.emote.point",
+     "key": null,
+     "label": "quark.emote.point"
+    },
+    {
+     "id": "quark.emote.shrug",
+     "key": null,
+     "label": "quark.emote.shrug"
+    },
+    {
+     "id": "quark.emote.headbang",
+     "key": null,
+     "label": "quark.emote.headbang"
+    },
+    {
+     "id": "quark.emote.weep",
+     "key": null,
+     "label": "quark.emote.weep"
+    },
+    {
+     "id": "quark.emote.facepalm",
+     "key": null,
+     "label": "quark.emote.facepalm"
+    },
+    {
+     "id": "quark.keybind.patreon_emote.dance",
+     "key": null,
+     "label": "quark.keybind.patreon_emote.dance"
+    },
+    {
+     "id": "quark.keybind.patreon_emote.tpose",
+     "key": null,
+     "label": "quark.keybind.patreon_emote.tpose"
+    },
+    {
+     "id": "quark.keybind.patreon_emote.dab",
+     "key": null,
+     "label": "quark.keybind.patreon_emote.dab"
+    },
+    {
+     "id": "quark.keybind.patreon_emote.jet",
+     "key": null,
+     "label": "quark.keybind.patreon_emote.jet"
+    },
+    {
+     "id": "quark.keybind.patreon_emote.exorcist",
+     "key": null,
+     "label": "quark.keybind.patreon_emote.exorcist"
+    },
+    {
+     "id": "quark.keybind.patreon_emote.zombie",
+     "key": null,
+     "label": "quark.keybind.patreon_emote.zombie"
+    }
+   ]
+  }
+ ]
+}

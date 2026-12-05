@@ -103,6 +103,29 @@ If it is 6.x, re-pin it with `packwiz mr add` and the exact 5.10.x version URL.
   needs Oculus 1.8.1+. Flywheel falls back to CPU rendering when shaders are on.
 - AntiXray is server-only and hides ores in the chunk data sent to clients.
 
+## Prism import zip
+
+`prism/Brass-Line.zip` is a Prism Launcher instance players import from its raw GitHub URL
+(Add Instance → Import). Built by `python3 prism/build-instance.py` (same design as the Cobble Crew
+pack): instance.cfg (6 GB, 1600×900 window, packwiz pre-launch command, `iconKey=brassline`),
+mmc-pack.json (Minecraft + Forge from `pack.toml`), the bootstrap jar, servers.dat,
+options.txt starter settings (`OPTIONS`), `config/oculus.properties` (shaderpack selected, on) and
+`shaderpacks/<filename>.txt` (Complementary Medium profile). Mods are not in the zip.
+
+- `prism/` is in `.packwizignore`, so it is never served to clients.
+- Rebuild and commit the zip after changing the Forge/Minecraft version, memory, server address,
+  starter settings or the shaderpack (its filename is baked into oculus.properties and the .txt).
+- `prism/brassline.png` is the instance icon (256×256 RGBA). Replace the file to change it.
+- Keymap: `prism/keybinds.json` lists every key binding of every client mod (taken from a real
+  instance's options.txt plus a jar scan), with a `ctx` per bind: game, gui, any, or jei (left at
+  JEI's defaults). The build fails on a key used twice in one context. A new mod with key bindings
+  must be added there, or its default may clash.
+- Controller layout: `controller-pack/` (Controlify default binds, pack_format 15) is zipped into
+  `resourcepacks/brass-line-controller.zip` by the build and served by packwiz; run `packwiz refresh`
+  after a rebuild changes it. Mod keys are addressed as `fabric-key-binding-api-v1:<key name>` even on
+  Forge. This Controlify (Forgified 2.1.9) has no `default_config`, so the radial menu can't be preset.
+- Keyboard and controller maps live in the Obsidian vault (Attachments/Controls, slug `brass-line`).
+
 ## Environment notes
 
 - `packwiz` is **not** currently installed on this machine (not in PATH). Install it

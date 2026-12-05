@@ -2,3 +2,5 @@ README.md
 CLAUDE.md
 .git/**
 .gitattributes
+prism/
+controller-pack/

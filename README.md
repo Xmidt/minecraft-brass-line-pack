@@ -14,6 +14,21 @@ This repo **is** the pack. Both the dedicated server and every player's client p
 
 ## For players — Prism Launcher setup
 
+**Quick way (recommended):** in Prism choose **Add Instance → Import** and paste:
+
+```
+https://raw.githubusercontent.com/Xmidt/minecraft-brass-line-pack/main/prism/Brass-Line.zip
+```
+
+That one zip sets everything up: Minecraft 1.20.1 + Forge 47.4.10, Java (automatic), 6 GB memory, the packwiz pre-launch command, the server in the multiplayer list, the Brass Line icon and the starter settings below. Click **Launch**; the first start downloads all mods.
+
+- **Starter settings:** the game starts in **fullscreen** (F11 for a 1600×900 window), render distance 10, simulation distance 8, max 120 FPS, VSync off, auto GUI scale, toggle sprint (tap Ctrl), auto-jump, narrator, entity blob shadows and the Realms advert off, and the first-launch screens are skipped. These are only starting values; change anything in Options as usual.
+- **Shaders:** *Complementary Reimagined* is selected and switched on with the *Medium* profile (Complementary's own default is High). **F6** turns shaders on/off, **F7** opens the shader pack screen (profiles: *Low* on weaker PCs, *High* on strong ones). Create contraptions render on the CPU while shaders are on (no Flywheel shader-compat mod for this Oculus version), so big moving builds and trains may cost FPS; press F6 if it stutters.
+- **Keys:** the zip comes with the Brass Line keymap: every mod key has its own key, nothing is bound twice. Create: **Left Alt** (hold) nearby toolboxes, **X** (hold) schematic menu, **C** bogey menu, **Y** cycle menu, **N** train route overlay, hold **W** over an item in a menu for its Ponder guide. Building: **R** (hold) block variants, **K** rotation lock, **Z** (hold) hotbar swapper. Map: **M** world map, **Ctrl+M** minimap, **B** new waypoint, **U** waypoint list. **V** quiver, **H** space-suit flight, **I** radio, **'** claims, **F6/F7** shaders, **F12** camera mode, numpad 0–5 Jade. Full list: `prism/keybinds.json`. It only seeds a new instance; change keys freely afterwards (Options → Controls → Key Binds, Controlling adds search).
+- **Controller:** Controlify works out of the box, and the zip switches on the *brass-line-controller* resource pack: **B** (hold) nearby toolboxes, **D-pad ◀** world map, the rest is Controlify's default layout (A jump, Y inventory, RT/LT attack/use, LB/RB hotbar, D-pad ▶ radial menu). Change buttons under Options → Controls → Controlify. A controller that was set up before the pack keeps its old buttons until *Reset All Binds* there.
+
+**Manual way:**
+
 1. Create a new instance on **Minecraft 1.20.1** with **Forge 47.4.10**.
 2. Download [`packwiz-installer-bootstrap.jar`](https://github.com/packwiz/packwiz-installer-bootstrap/releases) and place it in the instance's `.minecraft` folder (same folder as `options.txt`).
 3. In Prism: **Edit Instance → Settings → Custom Commands** → enable Custom Commands, and set the **pre-launch command** to:
@@ -97,15 +112,20 @@ Ad Astra
 > Ad Astra adds rockets, space suits, oxygen and the Moon, Mars, Venus, Mercury and Glacio. It ships its own Create recipes: the Mechanical Press makes steel, desh, ostrum and calorite plates, and the Crushing Wheels process the planet ores. Its machines run on Forge Energy, so Create Crafts & Additions alternators can power them. Steel is made in Ad Astra's Etrionic Blast Furnace from iron ingot + coal. Planets are new dimensions, so they generate fresh in an existing world. Overworld oil wells only appear in ocean chunks generated after this mod was added.
 
 ### UI / QoL (client only)
-Mouse Tweaks · Inventory Profiles Next · Controlling · Controlify: Forgified · YetAnotherConfigLib (YACL) · Simply Tooltips (required by Simply Swords on the client only)
+Mouse Tweaks · Inventory Profiles Next · libIPN · Controlling · Searchables · Controlify: Forgified · Simply Tooltips (required by Simply Swords on the client only)
 
 > JEI, Jade, JourneyMap, and AppleSkin are tagged **both**, not client-only — each needs a server-side counterpart to sync data the vanilla protocol doesn't send by default (recipes, block/entity info, saturation values).
 
-### Performance (client only)
-FerriteCore · Entity Culling · Embeddium
+### Performance & graphics (client only)
+Entity Culling · Embeddium · Oculus · Complementary Shaders – Reimagined (shaderpack)
+
+> FerriteCore is tagged **both**: it is a pure memory optimisation that works on the dedicated server as well as the client.
+
+### Server only
+AntiXray
 
 ### Required libraries (both)
-Moonlight Lib · Zeta · Citadel · Balm · TerraBlender · DragonLib · Kotlin for Forge · libIPN · Searchables · Architectury API · Fzzy Config · playerAnimator · Cloth Config API · Botarium · Resourceful Lib · Resourceful Config
+Moonlight Lib · Zeta · Citadel · Balm · TerraBlender · DragonLib · Kotlin for Forge · YetAnotherConfigLib (YACL) · Architectury API · Fzzy Config · playerAnimator · Cloth Config API · Botarium · Resourceful Lib · Resourceful Config
 
 ### Auto-pulled dependencies
 A handful of libraries get pulled in automatically by the mods above and aren't added directly — Flywheel & Ponder (Create), KumaAPI & Common Networking (Controlify), TRender & MixinSquared (EntityCulling family), TRansition, and JourneyMap API. These don't need managing by hand; packwiz keeps them in step with whatever mod requires them.

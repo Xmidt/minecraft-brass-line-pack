@@ -256,6 +256,10 @@ hash = "b43f507cffbcc7178b184fa63b2d74fc6b2b8103c4d299ec5633ccf1f5abdafb"
 metafile = true
 
 [[files]]
+file = "resourcepacks/brass-line-controller.zip"
+hash = "918b1861c62414e21975e3aa99a88d985e124dbe6a1003037dd02018528a52eb"
+
+[[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "75d1d2488a0c332a9a58af7e57f980a1b006c02b3a1c580fbd50443088e4eab0"
 metafile = true
