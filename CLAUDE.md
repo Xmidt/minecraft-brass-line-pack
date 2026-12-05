@@ -133,3 +133,6 @@ options.txt starter settings (`OPTIONS`), `config/oculus.properties` (shaderpack
   running the commands above. Never edit hashes in `index.toml`/`pack.toml` by hand to get around this.
 - Verify a change with `packwiz list -s client` / `packwiz list -s server`. Ideally, test a
   client launch and a server start before pushing.
+
+## Controls cheat sheets
+`controls/` holds the keyboard and controller maps for players (`brass-line-controls.svg/.pdf`, `brass-line-controller.svg/.pdf`). The entries in `controls/build.py` are written by hand: keep them in step with `prism/keybinds.json` and `controller-pack/`, then run `python3 -I controls/build.py` (PDFs need ImageMagick `magick`). `keyboard.py`/`controller.py` only draw. `controls/` is in `.packwizignore`.
