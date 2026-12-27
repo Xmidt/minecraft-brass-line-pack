@@ -24,7 +24,7 @@ GAMES['brass-line'] = (
      '/': ('Command', 'action'), 'Tab': ('Players\n(hold)', 'action'), **{str(i): (f'Hotbar {i}', 'action') for i in range(1, 10)},
      'Z': ('Hotbar\nswap', 'action'), 'V': ('Quiver', 'action'), 'H': ('Suit\nflight', 'action'), 'I': ('Radio', 'action'),
      'LAlt': ('Toolbox\n(hold)', 'item'), 'X': ('Schematic\n(hold)', 'item'), 'C': ('Bogey\nmenu', 'item'),
-     'Y': ('Cycle\nmenu', 'item'), 'N': ('Route\noverlay', 'item'), 'R': ('Variants\n(hold)', 'item'), 'K': ('Rotation\nlock', 'item'),
+     'Y': ('Cycle\nmenu', 'item'), 'N': ('Route\noverlay', 'item'), ',': ('Cannon\naim (hold)', 'item'), 'R': ('Variants\n(hold)', 'item'), 'K': ('Rotation\nlock', 'item'),
      'M': ('World\nmap', 'view'), 'B': ('New\nwaypoint', 'view'), 'U': ('Waypoint\nlist', 'view'),
      '[': ('Minimap\ntype', 'view'), '\\': ('Minimap\npreset', 'view'), '=': ('Zoom +', 'view'), '-': ('Zoom −', 'view'),
      'P': ('Social', 'system'), "'": ('Claims', 'system'), 'L': ('Advance-\nments', 'system'),

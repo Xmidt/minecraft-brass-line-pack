@@ -1,5 +1,5 @@
 {
- "_about": "The Brass Line default keymap. build-instance.py writes it into minecraft/options.txt in the Prism import zip. Keys are Minecraft key names (key.keyboard.*, key.mouse.*, ':CONTROL' etc. for a modifier); null = unbound. Every key binding of every mod in the pack is listed so nothing is left on a clashing default. ctx says where a key works: game (default, while playing), gui (only inside a screen), any (both), jei (JEI's own screen contexts, left at JEI defaults). No key may appear twice in the same context. Rebuild the zip after editing: python3 prism/build-instance.py",
+ "_about": "The Brass Line default keymap. build-instance.py writes it into minecraft/options.txt in the Prism import zip. Keys are Minecraft key names (key.keyboard.*, key.mouse.*, ':CONTROL' etc. for a modifier); null = unbound. Every key binding of every mod in the pack is listed so nothing is left on a clashing default. ctx says where a key works: game (default, while playing), gui (only inside a screen), any (both), jei (JEI's own screen contexts, left at JEI defaults), cannon (only while controlling a cannon, so it may share a key with game). No key may appear twice in the same context. Rebuild the zip after editing: python3 prism/build-instance.py",
  "data_version": 3465,
  "groups": [
   {
@@ -184,6 +184,19 @@
      "key": "key.keyboard.n",
      "label": "Train route overlay options (Railways Navigator)",
      "short": "Route"
+    },
+    {
+     "id": "key.createbigcannons.fire_controlled_cannon",
+     "key": "key.mouse.left",
+     "label": "Fire the cannon you control (Create Big Cannons)",
+     "short": "Fire cannon",
+     "ctx": "cannon"
+    },
+    {
+     "id": "key.createbigcannons.pitch_mode",
+     "key": "key.keyboard.comma",
+     "label": "Cannon carriage: aim mode (hold, Create Big Cannons)",
+     "short": "Cannon aim"
     },
     {
      "id": "key.ponder.ponder",

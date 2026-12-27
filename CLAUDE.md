@@ -103,6 +103,9 @@ If it is 6.x, re-pin it with `packwiz mr add` and the exact 5.10.x version URL.
   needs Oculus 1.8.1+. Flywheel falls back to CPU rendering when shaders are on.
 - AntiXray is server-only and hides ores in the chunk data sent to clients.
 
+- Create Big Cannons 5.11.4 needs Create 6.0.7 up to (not including) 6.1, plus Ritchie's Projectile Library (`mods/rpl.pw.toml`, both).
+  Block damage is `damageRestriction` in `world/serverconfig/createbigcannons-server.toml` on the server (default `ALL_DAMAGE`).
+
 ## Prism import zip
 
 `prism/Brass-Line.zip` is a Prism Launcher instance players import from its raw GitHub URL
